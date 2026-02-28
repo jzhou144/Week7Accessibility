@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- Added viewport for mobile accessibility -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Things to Do in Philadelphia</title>
+
+  <!-- External stylesheet only (no inline CSS) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 
+    Accessibility Improvements:
+    - Added lang="en" to HTML element
+    - Added viewport meta tag for mobile scaling
+    - Used semantic HTML (header, nav, main, aside, footer)
+    - Added aria-label to navigation
+    - Improved link accessibility (descriptive text + rel="noopener")
+    - Verified color contrast using WebAIM Contrast Checker (WCAG AA compliant)
+    - Ensured keyboard focus visibility (handled in CSS)
+  -->
+
+  <!-- Header section -->
+  <header class="header">
+    <h1>Things to Do in Philadelphia</h1>
+  </header>
+
+  <!-- Navigation bar -->
+  <nav class="nav" aria-label="Main Navigation">
+    <a href="#">Home</a>
+    <a href="#">Upcoming Events</a>
+    <a href="#">About Philadelphia</a>
+  </nav>
+
+  <!-- Main layout container using Flexbox -->
+  <div class="container">
+
+    <!-- Main content -->
+    <main class="content">
+      <h2>Upcoming Events</h2>
+
+      <!-- Event 1 -->
+      <section class="event">
+        <h3>African American Children’s Book Fair</h3>
+        <p><strong>Date:</strong> February 7, 2026</p>
+        <p><strong>Time:</strong> 1:00 PM – 4:00 PM</p>
+        <p><strong>Location:</strong> Pennsylvania Convention Center</p>
+        <p><strong>Tickets:</strong> Free event</p>
+      </section>
+
+      <!-- Event 2 -->
+      <section class="event">
+        <h3>Lunar New Year Dumpling Workshop</h3>
+        <p><strong>Date:</strong> February 8, 2026</p>
+        <p><strong>Time:</strong> 11:00 AM – 2:00 PM</p>
+        <p><strong>Location:</strong> Dumpling Academy, Philadelphia, PA</p>
+        <p>
+          <strong>Tickets:</strong>
+          <!-- Added descriptive link text and security attributes -->
+          <a href="https://www.visitphilly.com/articles/philadelphia/lunar-new-year-in-philadelphia/"
+             target="_blank"
+             rel="noopener noreferrer">
+             Register for Lunar New Year Workshop
+          </a>
+        </p>
+      </section>
+
+      <!-- Event 3 -->
+      <section class="event">
+        <h3>Philadelphia Flower Show</h3>
+        <p><strong>Date:</strong> February 28 – March 8, 2026</p>
+        <p><strong>Time:</strong> All day</p>
+        <p><strong>Location:</strong> Pennsylvania Convention Center</p>
+        <p>
+          <strong>Tickets:</strong>
+          <!-- More descriptive link text -->
+          <a href="https://phsonline.org/the-flower-show"
+             target="_blank"
+             rel="noopener noreferrer">
+             Buy Tickets for the Philadelphia Flower Show
+          </a>
+        </p>
+      </section>
+
+    </main>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>Why Visit Philly?</h3>
+      <p>
+        Philadelphia is known for its history, arts, food, and sports.
+        There’s always something happening, whether you enjoy museums,
+        live performances, or outdoor events.
+      </p>
+    </aside>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Things to Do in Philadelphia</p>
+  </footer>
+
+</body>
+</html>
